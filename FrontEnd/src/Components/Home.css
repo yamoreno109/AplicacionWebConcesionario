@@ -1,0 +1,20 @@
+.container {
+  max-width: 1200px; /* Ancho máximo del contenido */
+  margin: 0 auto; /* Centrar el contenido en la página */
+  padding: 20px; /* Espacio alrededor del contenido */
+  box-sizing: border-box; /* Incluye el padding y el border en el ancho total */
+  display: flex; /* Usamos flexbox para alinear elementos */
+  justify-content: center; /* Centramos los elementos horizontalmente */
+  align-items: center; /* Centramos los elementos verticalmente */
+}
+
+.image-container {
+  max-width: 50%; /* Limitamos el ancho máximo de la imagen */
+  max-height: 50%; /* Limitamos la altura máxima de la imagen */
+}
+
+.image-container img {
+  width: 50%; /* Ajustamos el ancho de la imagen al 100% del contenedor */
+  height: 50%; /* Mantenemos la proporción de la imagen */
+  object-fit: contain; /* Escalamos la imagen para que quepa completamente dentro del contenedor manteniendo su relación de aspecto */
+}

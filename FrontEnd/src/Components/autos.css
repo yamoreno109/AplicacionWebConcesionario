@@ -1,0 +1,50 @@
+/* autos.css */
+
+.autos-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.autos-title {
+  font-size: 50px;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 50px;
+}
+
+.autos-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centra los elementos horizontalmente */
+  gap: 20px; /* Espacio entre elementos */
+  margin-top: 20px;
+}
+
+.autos-item {
+  width: calc(33.33% - 20px);
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.autos-item-img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+  margin: auto; /* Centra la imagen horizontalmente */
+}
+
+.autos-item-name {
+  font-size: 18px;
+  margin-top: 10px;
+  text-align: center; /* Centra el texto horizontalmente */
+}
+
+.autos-item-price {
+  font-size: 16px;
+  color: #666;
+  text-align: center; /* Centra el texto horizontalmente */
+}

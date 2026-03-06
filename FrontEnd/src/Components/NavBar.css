@@ -1,0 +1,40 @@
+.navbar {
+  background-color: #333; /* color de fondo */
+  color: #fff; /* color de texto */
+  padding: 20px; /* espaciado interno */
+  width: 100%; /* ancho al 100% */
+  position: fixed; /* Ajustado a fixed para mantener la barra fija en la parte superior */
+  top: 0; /* Sitúa la barra en la parte superior */
+}
+
+.navbar ul {
+  list-style: none; /* elimina los puntos de lista */
+  margin: 0; /* elimina el margen */
+  padding: 0; /* elimina el espaciado interno */
+  display: flex; /* Utiliza flexbox para alinear los elementos */
+  justify-content: center; /* Centra los elementos horizontalmente */
+}
+
+.navbar li {
+  margin-right: 20px; /* espacio entre elementos */
+}
+
+.navbar a {
+  color: #fff; /* color de enlace */
+  text-decoration: none; /* elimina la subrayado del enlace */
+}
+
+.navbar a:hover {
+  color: #ffd700; /* color de enlace al pasar el mouse */
+}
+
+.navbar ul li a,
+.navbar ul li span.logout-link {
+  text-decoration: none;
+  color: #fffefd;
+  cursor: pointer;
+}
+
+.navbar ul li span.logout-link:hover {
+  text-decoration: underline;
+}

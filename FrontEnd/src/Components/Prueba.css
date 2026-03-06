@@ -1,0 +1,45 @@
+/* TestDriveForm.css */
+
+.test-drive-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.test-drive-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 10px;
+}
+
+.test-drive-form label {
+  font-weight: bold;
+}
+
+.test-drive-form input,
+.test-drive-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center; /* Centra el botón horizontalmente */
+}
+
+.test-drive-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.test-drive-form button:hover {
+  background-color: #0056b3;
+}

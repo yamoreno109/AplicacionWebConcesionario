@@ -1,0 +1,57 @@
+/* repuestos.css */
+
+.repuestos-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.repuestos-title {
+  font-size: 50px;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 50px;
+}
+
+.repuestos-description {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.repuestos-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.repuestos-item {
+  width: calc(33.33% - 20px);
+  margin-right: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.repuestos-item:last-child {
+  margin-right: 0;
+}
+
+.repuestos-item-img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+  margin: 0 auto;
+}
+
+.repuestos-item-name {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.repuestos-item-price {
+  font-size: 16px;
+  color: #666;
+}

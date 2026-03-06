@@ -1,0 +1,52 @@
+/* src/components/Login.css */
+
+.login-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 20px;
+  display: flex; /* Añadido */
+  flex-direction: column; /* Añadido */
+  justify-content: center; /* Añadido */
+  align-items: center; /* Añadido */
+  position: absolute; /* Añadido */
+  top: 50%; /* Añadido */
+  left: 50%; /* Añadido */
+  transform: translate(-50%, -50%); /* Añadido */
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+}
+
+.login-container input[type='text'],
+.login-container input[type='password'] {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid blue;
+  border-radius: 5px;
+  margin: 0 auto;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.login-container button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: red;
+  margin-bottom: 10px;
+}
